@@ -34,7 +34,7 @@ This project applies the Box–Jenkins methodology to forecast annual cancer dea
 
 ## Best Model
 
-**ARIMA(1,1,1)**
+  ARIMA(1,1,1)
 
 ## Evaluation Metrics
 
